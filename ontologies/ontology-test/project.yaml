@@ -1,0 +1,32 @@
+apiVersion: "oracle.datahub.ontology/v1"
+kind: "OntologyProject"
+metadata:
+  key: "ontology-test"
+  name: "Ontology Test"
+  createdAt: "2026-06-23T11:04:39Z"
+  updatedAt: "2026-06-23T11:04:39Z"
+spec:
+  namespace: "ontology_test"
+  baseIri: "https://datahub.oracle.com/ontology/ontology-test#"
+  profile: "dev"
+  schema: "AIDP_ONTOLOGY"
+  propertyGraph:
+    emitDrop: true
+    graphName: "ONTOLOGY_TEST_PG"
+  artifacts:
+    concepts:
+      - "concepts/*.ttl"
+    validation:
+      engine: "SHACL"
+      files:
+        - "validation/*.shacl.ttl"
+    reasoning:
+      swrlEngine: "Pellet"
+      ruleFiles:
+        - "rules/*.swrl"
+        - "rules/*.ttl"
+    dataIntegration:
+      r2rml:
+        - "mappings/*.r2rml.ttl"
+      rml:
+        - "mappings/*.rml.ttl"

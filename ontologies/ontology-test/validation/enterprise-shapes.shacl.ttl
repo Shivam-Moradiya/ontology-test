@@ -1,0 +1,5 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ontology_test: <https://datahub.oracle.com/ontology/ontology-test#> .
+
+# Define SHACL node and property shapes for ontology instances here.

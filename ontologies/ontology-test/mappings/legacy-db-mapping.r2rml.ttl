@@ -1,0 +1,3 @@
+@prefix ontology_test: <https://datahub.oracle.com/ontology/ontology-test#> .
+
+# Add project-specific RDF content here.
